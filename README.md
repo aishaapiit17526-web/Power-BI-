@@ -8,11 +8,11 @@ A Power BI dashboard comparing cancellations and booking trends for two types of
 
 ## Dashboard
 
-![Booking overview](overview.png)
+![Booking overview](overview.png.jpeg)
 
-![Cancellation analysis](cancellation-analysis.png)
+![Cancellation analysis](cancellation-analysis.png.jpeg)
 
-![Operational and rate analysis](operational-analysis.png)
+![Operational and rate analysis](operational-analysis.png.jpeg)
 
 ## What I found
 
